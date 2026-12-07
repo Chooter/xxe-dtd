@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Attributes>
+  <Attribute Name="subject" Value="xml_test2"/>
+  <Attribute Name="data" Value="hello_from_xml2"/>
+</Attributes>

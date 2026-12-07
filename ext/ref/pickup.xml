@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE foo [
-  <!ENTITY xxe SYSTEM "file:///secrets.xml">
-]>
-<response subject="xxe_test">
-  <attribute name="data">&xxe;</attribute>
+<response>
+  <subject>xml_test_no_xxe</subject>
+  <attributes>
+    <attribute name="data" value="hello_from_xml"/>
+  </attributes>
 </response>
