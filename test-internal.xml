@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [
+  <!ENTITY internal "ENTITY_RESOLVED_OK">
+]>
+<Attributes>
+  <subject>&internal;</subject>
+  <REF>xxe-test-ref</REF>
+</Attributes>
