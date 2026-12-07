@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Attributes [
+  <!ENTITY xxetest "XXE_ENTITY_RESOLVED">
+]>
+<Attributes>
+  <subject>&xxetest;</subject>
+  <firstName>TestFirst</firstName>
+  <lastName>TestLast</lastName>
+  <REF>TESTREF123</REF>
+</Attributes>

