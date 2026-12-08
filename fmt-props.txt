@@ -1,0 +1,3 @@
+REF=PROPS_TEXT_TEST
+subject=joe
+firstName=Joe
